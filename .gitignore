@@ -1,0 +1,10 @@
+# Root secrets
+.env
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+CLAUDE.md
